@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8dfe8">
+<title>We Are Two! — Anniversary Invitation</title>
+<style>
+  :root{
+    --pink:#f4d5df; --pale:#fff8fa; --rose:#b65f7e; --deep:#754256;
+    --line:#edc5d2; --white:#fff;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; min-height:100vh; padding:28px 15px 44px;
+    background:linear-gradient(145deg,#fff8fa 0%,#f8e2e9 55%,#f5d8e3 100%);
+    color:var(--deep); font-family:ui-rounded,"Avenir Next",Avenir,"Segoe UI",sans-serif;
+  }
+  .page{width:min(100%,510px);margin:0 auto}
+  .topline{display:flex;justify-content:space-between;align-items:center;color:var(--rose);
+    font-size:10px;letter-spacing:.16em;font-weight:700;padding:0 5px 13px}
+  .card{
+    background:rgba(255,255,255,.88);border:1px solid rgba(237,197,210,.9);
+    border-radius:25px;overflow:hidden;box-shadow:0 18px 55px rgba(153,87,112,.12)
+  }
+  .hero{padding:31px 25px 24px;text-align:center;background:linear-gradient(160deg,#fff9fb,#f8e1e9)}
+  .eyebrow{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--rose);font-weight:700}
+  h1{font-family:Georgia,serif;font-size:clamp(42px,11vw,62px);line-height:.98;letter-spacing:-.055em;
+    color:var(--deep);margin:15px 0 7px;font-weight:500}
+  .subtitle{font-family:Georgia,serif;font-size:19px;font-style:italic;color:var(--rose);margin:0}
+  .bow{font-size:27px;color:#cf8ca4;margin:14px auto 2px}
+  .details{padding:22px 25px 20px}
+  .section-title{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--rose);font-weight:800;margin:0 0 15px}
+  .detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .detail{background:#fff5f8;border:1px solid #f2d9e2;border-radius:14px;padding:13px 14px;min-height:72px}
+  .detail.full{grid-column:1/-1}
+  .label{display:block;font-size:9px;letter-spacing:.15em;text-transform:uppercase;color:#b77b91;font-weight:800;margin-bottom:7px}
+  .value{font-size:14px;font-weight:650;color:var(--deep)}
+  .schedule{padding:4px 25px 23px}
+  .event{display:grid;grid-template-columns:86px 1fr;gap:13px;align-items:center;padding:13px 0;border-top:1px solid #f2e0e6}
+  .time{border-radius:11px;background:#fae9ef;padding:11px 7px;text-align:center;color:#a65373;font-size:11px;font-weight:800;white-space:nowrap}
+  .event h3{font-size:15px;margin:0 0 4px;color:var(--deep)}
+  .event p{font-size:12px;color:#987486;margin:0;line-height:1.45}
+  .footer{padding:0 25px 25px;text-align:center}
+  .rsvp{appearance:none;border:0;border-radius:999px;background:#b96886;color:white;padding:14px 24px;
+    font-size:12px;font-weight:800;letter-spacing:.1em;cursor:pointer;width:100%;
+    box-shadow:0 7px 18px rgba(185,104,134,.2);transition:transform .15s,background .15s}
+  .rsvp:hover{background:#a95676;transform:translateY(-1px)}
+  .rsvp:focus-visible{outline:3px solid #e6a9be;outline-offset:3px}
+  #reply{min-height:18px;margin:12px 0 0;font-size:12px;color:#a65373}
+  .fine{font-size:9px;letter-spacing:.16em;color:#bd8a9d;margin-top:16px}
+  .tinybow{color:#d49aad}
+  @media(max-width:370px){.hero{padding:27px 18px 20px}.details,.schedule{padding-left:18px;padding-right:18px}.footer{padding-left:18px;padding-right:18px}.detail{padding:11px}}
+</style>
+</head>
+<body>
+<main class="page">
+  <div class="topline"><span>A SPECIAL OCCASION</span><span>NO. 002 ♡</span></div>
+  <article class="card">
+    <header class="hero">
+      <div class="eyebrow">Save the date · You're invited</div>
+      <h1>WE ARE<br>TWO!</h1>
+      <p class="subtitle">Second Anniversary</p>
+      <div class="bow" aria-hidden="true">୨୧</div>
+    </header>
+
+    <section class="details" aria-label="Event details">
+      <h2 class="section-title">The details</h2>
+      <div class="detail-grid">
+        <div class="detail"><span class="label">Date</span><span class="value">28 December 2026</span></div>
+        <div class="detail"><span class="label">Time</span><span class="value">1:00 PM onwards</span></div>
+        <div class="detail full"><span class="label">Dress code</span><span class="value">Cute enough for photos,<br>comfy enough for the luge 🤍</span></div>
+      </div>
+    </section>
+
+    <section class="schedule" aria-label="Itinerary">
+      <h2 class="section-title">The itinerary</h2>
+      <div class="event">
+        <div class="time">1:00 PM</div>
+        <div><h3>Singapore Oceanarium</h3><p>An afternoon under the sea 🐠</p></div>
+      </div>
+      <div class="event">
+        <div class="time">5:30 PM</div>
+        <div><h3>Kkot Don 360</h3><p>Korean BBQ dinner 🥩🔥</p></div>
+      </div>
+      <div class="event">
+        <div class="time">8:00 PM</div>
+        <div><h3>Night Luge</h3><p>Ending the day with a little adventure 🌙</p></div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <button class="rsvp" id="rsvp" type="button">ACCEPT INVITATION ♡</button>
+      <p id="reply" role="status" aria-live="polite"></p>
+      <div class="fine">MADE FOR TWO <span class="tinybow">୨୧</span> YEAR TWO</div>
+    </footer>
+  </article>
+</main>
+<script>
+  const button = document.getElementById('rsvp');
+  const reply = document.getElementById('reply');
+  button.addEventListener('click', () => {
+    button.textContent = 'INVITATION ACCEPTED ✓';
+    button.disabled = true;
+    button.style.opacity = '.85';
+    reply.textContent = "It's a date! See you there ♡";
+  });
+</script>
+</body>
+</html>
